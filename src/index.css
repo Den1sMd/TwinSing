@@ -1,0 +1,104 @@
+body {
+  margin: 0%;
+  background-color: rgb(95, 88, 88);
+  overflow: hidden;
+}
+
+.container-music {
+  width: 100%;
+  height: 60rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.for-animation {
+  display: flex;
+  flex-direction: row;
+  background-color: red;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 20%;
+}
+
+.container-cadre {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(65, 59, 59);
+  height: 20rem;
+  width: 20rem;
+  border-radius: 20px;
+}
+
+.for-image-in-cadre {
+  display: flex;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  border-radius: 30px;
+  opacity: 60%;
+}
+
+.container-image {
+  display: flex;
+  width: 98%;
+  height: 98%;
+}
+
+.container-next-back {
+  position: absolute;
+  flex-direction: row;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.buttons-style {
+  width: 50px;
+  opacity: 80%;
+  cursor: pointer;
+}
+
+.buttons-style:hover {
+  width: 50px;
+  opacity: 100%;
+  cursor: pointer;
+}
+
+.container-button {
+  display: flex;
+  flex-direction: row;
+  align-items: end;
+  position: absolute;
+  top: 100px;
+  gap: 60px;
+}
+
+.song-title {
+  color: white;
+  font-size: 50px;
+  font-style: italic;
+  border-bottom: solid 3px rgb(180, 169, 169);
+}
+
+.text-in-header {
+  color: white;
+  font-size: 40px;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+.word-edit-in-header {
+  color: white;
+  font-size: 40px;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
