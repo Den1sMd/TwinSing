@@ -6,6 +6,8 @@ function App() {
   const [index, setIndex] = useState<number>(3);
   const [pause, setPause] = useState(false);
 
+  const [showpanel, setShowpanel] = useState(true);
+
   const [changeleftvalue, setChangeleftvalue] = useState(1);
   const [changerightvalue, setChangerightvalue] = useState(1);
 
@@ -27,6 +29,12 @@ function App() {
   useEffect(() => {
     if (index == songs.length - 1) {
       setChangerightvalue(0);
+      setChangeleftvalue(1);
+    } else if (index == 0) {
+      setChangeleftvalue(0);
+      setChangerightvalue(1);
+    } else if (index != songs.length && index != 0) {
+      setChangerightvalue(1);
       setChangeleftvalue(1);
     }
   }, [index]);
@@ -87,6 +95,38 @@ function App() {
           </div>
         ) : (
           "Chargement..."
+        )}
+        <div className="button-container">
+          <button onClick={() => setShowpanel(true)} className="edit-button">
+            Choisir
+          </button>
+        </div>
+
+        {showpanel ? (
+          <div className="panel-show">
+            <div className="for-exit">
+              <button
+                onClick={() => setShowpanel(false)}
+                className="exit-panel"
+              >
+                Fermer
+              </button>
+            </div>
+
+            <div className="container-for-lyrics">
+              <div className="video-container">
+                <p className="text-in-header">Video rec ici</p>
+              </div>
+
+              <div className="lyrics-panel">
+                <div className="container-effect">
+                  <p className="text-in-header">Lyrics, Bla, bla, bla</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        ) : (
+          <div> </div>
         )}
       </div>
     </>

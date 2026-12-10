@@ -102,3 +102,105 @@ body {
   font-weight: weight;
   font-style: normal;
 }
+
+.button-container {
+  width: 20rem;
+  height: 5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.edit-button {
+  border: none;
+  background-color: rgb(34, 33, 33);
+  color: rgb(233, 231, 231);
+  width: 100%;
+  height: 70%;
+  border-radius: 40px;
+  font-size: 30px;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: italic;
+  cursor: pointer;
+  transform: scale(1);
+  transition: ease-in-out 0.2s;
+}
+
+.edit-button:hover {
+  transform: scale(1.05);
+}
+
+.panel-show {
+  background-color: rgb(22, 21, 21);
+  position: absolute;
+  width: 100rem;
+  height: 50rem;
+  border-radius: 40px;
+  flex-direction: column;
+  display: flex;
+}
+
+.for-exit {
+  display: flex;
+  width: 100%;
+  height: 12%;
+  justify-content: end;
+  margin-right: 5%;
+}
+
+.exit-panel {
+  display: flex;
+  width: 7rem;
+  height: 2rem;
+  margin-top: 3%;
+  margin-right: 2%;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(54, 53, 53);
+  border-radius: 30px;
+  border: solid 1px rgb(77, 76, 76);
+  font-size: 20px;
+  color: rgb(212, 210, 210);
+  cursor: pointer;
+}
+
+.exit-panel:hover {
+  border: solid 2px rgb(77, 76, 76);
+}
+
+.container-for-lyrics {
+  width: 100%;
+  height: 80%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.video-container {
+  display: flex;
+  margin-left: 5%;
+  background-color: black;
+  border-radius: 20px;
+  height: 70%;
+  width: 45%;
+}
+
+.lyrics-panel {
+  display: flex;
+  margin-right: 5%;
+  background-color: rgb(10, 10, 10);
+  justify-content: center;
+  align-items: center;
+  border-radius: 30px;
+  height: 90%;
+  width: 30%;
+}
+
+.container-effect {
+  height: 92%;
+  width: 85%;
+  border-radius: 30px;
+  display: flex;
+}
